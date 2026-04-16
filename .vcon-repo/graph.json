@@ -1,0 +1,306 @@
+{
+  "schema_version": "1.0.0",
+  "repo": "load_test",
+  "repo_version": "0.1.0",
+  "archetype": "python-library",
+  "generated_at": "2026-04-16T15:15:45.074829+00:00",
+  "stats": {
+    "node_count": 44,
+    "edge_count": 2
+  },
+  "nodes": [
+    {
+      "id": "dependency:fastapi",
+      "type": "dependency",
+      "name": "fastapi",
+      "file": "pyproject.toml"
+    },
+    {
+      "id": "dependency:uvicorn",
+      "type": "dependency",
+      "name": "uvicorn",
+      "file": "pyproject.toml"
+    },
+    {
+      "id": "dependency:httpx",
+      "type": "dependency",
+      "name": "httpx",
+      "file": "pyproject.toml"
+    },
+    {
+      "id": "dependency:pydantic",
+      "type": "dependency",
+      "name": "pydantic",
+      "file": "pyproject.toml"
+    },
+    {
+      "id": "dependency:click",
+      "type": "dependency",
+      "name": "click",
+      "file": "pyproject.toml"
+    },
+    {
+      "id": "dependency:rich",
+      "type": "dependency",
+      "name": "rich",
+      "file": "pyproject.toml"
+    },
+    {
+      "id": "dependency:asyncio-throttle",
+      "type": "dependency",
+      "name": "asyncio-throttle",
+      "file": "pyproject.toml"
+    },
+    {
+      "id": "dependency:aiofiles",
+      "type": "dependency",
+      "name": "aiofiles",
+      "file": "pyproject.toml"
+    },
+    {
+      "id": "dependency:python-multipart",
+      "type": "dependency",
+      "name": "python-multipart",
+      "file": "pyproject.toml"
+    },
+    {
+      "id": "dependency:vcon",
+      "type": "dependency",
+      "name": "vcon",
+      "file": "pyproject.toml"
+    },
+    {
+      "id": "dependency:pyyaml",
+      "type": "dependency",
+      "name": "pyyaml",
+      "file": "pyproject.toml"
+    },
+    {
+      "id": "dependency:pytest",
+      "type": "dependency",
+      "name": "pytest",
+      "file": "pyproject.toml"
+    },
+    {
+      "id": "dependency:pytest-asyncio",
+      "type": "dependency",
+      "name": "pytest-asyncio",
+      "file": "pyproject.toml"
+    },
+    {
+      "id": "dependency:python-dotenv",
+      "type": "dependency",
+      "name": "python-dotenv",
+      "file": "pyproject.toml"
+    },
+    {
+      "id": "dependency:pypdf",
+      "type": "dependency",
+      "name": "pypdf",
+      "file": "pyproject.toml"
+    },
+    {
+      "id": "dependency:pillow",
+      "type": "dependency",
+      "name": "pillow",
+      "file": "pyproject.toml"
+    },
+    {
+      "id": "function:show_demo_info",
+      "type": "function",
+      "name": "show_demo_info",
+      "file": "demo.py",
+      "line": 20
+    },
+    {
+      "id": "function:show_usage_examples",
+      "type": "function",
+      "name": "show_usage_examples",
+      "file": "demo.py",
+      "line": 33
+    },
+    {
+      "id": "function:show_configuration_options",
+      "type": "function",
+      "name": "show_configuration_options",
+      "file": "demo.py",
+      "line": 59
+    },
+    {
+      "id": "function:show_test_flow",
+      "type": "function",
+      "name": "show_test_flow",
+      "file": "demo.py",
+      "line": 78
+    },
+    {
+      "id": "function:show_sample_results",
+      "type": "function",
+      "name": "show_sample_results",
+      "file": "demo.py",
+      "line": 110
+    },
+    {
+      "id": "function:main",
+      "type": "function",
+      "name": "main",
+      "file": "demo.py",
+      "line": 145
+    },
+    {
+      "id": "class:TestConfig",
+      "type": "class",
+      "name": "TestConfig",
+      "file": "load_test_app.py",
+      "line": 48
+    },
+    {
+      "id": "class:WebhookData",
+      "type": "class",
+      "name": "WebhookData",
+      "file": "load_test_app.py",
+      "line": 71
+    },
+    {
+      "id": "class:LoadTester",
+      "type": "class",
+      "name": "LoadTester",
+      "file": "load_test_app.py",
+      "line": 80
+    },
+    {
+      "id": "function:main",
+      "type": "function",
+      "name": "main",
+      "file": "load_test_app.py",
+      "line": 555
+    },
+    {
+      "id": "function:test_conserver_connection",
+      "type": "function",
+      "name": "test_conserver_connection",
+      "file": "test_setup.py",
+      "line": 15
+    },
+    {
+      "id": "function:test_sample_vcons",
+      "type": "function",
+      "name": "test_sample_vcons",
+      "file": "test_setup.py",
+      "line": 46
+    },
+    {
+      "id": "function:test_dependencies",
+      "type": "function",
+      "name": "test_dependencies",
+      "file": "test_setup.py",
+      "line": 76
+    },
+    {
+      "id": "function:main",
+      "type": "function",
+      "name": "main",
+      "file": "test_setup.py",
+      "line": 93
+    },
+    {
+      "id": "function:webhook_endpoint",
+      "type": "function",
+      "name": "webhook_endpoint",
+      "file": "test_webhook.py",
+      "line": 20
+    },
+    {
+      "id": "function:get_webhooks",
+      "type": "function",
+      "name": "get_webhooks",
+      "file": "test_webhook.py",
+      "line": 34
+    },
+    {
+      "id": "config:CONSERVER_TOKEN",
+      "type": "config",
+      "name": "CONSERVER_TOKEN",
+      "file": "load_test_app.py"
+    },
+    {
+      "id": "config:CONSERVER_URL",
+      "type": "config",
+      "name": "CONSERVER_URL",
+      "file": "load_test_app.py"
+    },
+    {
+      "id": "config:JLINC_AGREEMENT_ID",
+      "type": "config",
+      "name": "JLINC_AGREEMENT_ID",
+      "file": "load_test_app.py"
+    },
+    {
+      "id": "config:JLINC_ARCHIVE_API_KEY",
+      "type": "config",
+      "name": "JLINC_ARCHIVE_API_KEY",
+      "file": "load_test_app.py"
+    },
+    {
+      "id": "config:JLINC_ARCHIVE_API_URL",
+      "type": "config",
+      "name": "JLINC_ARCHIVE_API_URL",
+      "file": "load_test_app.py"
+    },
+    {
+      "id": "config:JLINC_DATA_STORE_API_KEY",
+      "type": "config",
+      "name": "JLINC_DATA_STORE_API_KEY",
+      "file": "load_test_app.py"
+    },
+    {
+      "id": "config:JLINC_DATA_STORE_API_URL",
+      "type": "config",
+      "name": "JLINC_DATA_STORE_API_URL",
+      "file": "load_test_app.py"
+    },
+    {
+      "id": "config:JLINC_DLQ_VCON_ON_ERROR",
+      "type": "config",
+      "name": "JLINC_DLQ_VCON_ON_ERROR",
+      "file": "load_test_app.py"
+    },
+    {
+      "id": "config:JLINC_ENABLED",
+      "type": "config",
+      "name": "JLINC_ENABLED",
+      "file": "load_test_app.py"
+    },
+    {
+      "id": "config:JLINC_HASH_EVENT_DATA",
+      "type": "config",
+      "name": "JLINC_HASH_EVENT_DATA",
+      "file": "load_test_app.py"
+    },
+    {
+      "id": "config:JLINC_SYSTEM_PREFIX",
+      "type": "config",
+      "name": "JLINC_SYSTEM_PREFIX",
+      "file": "load_test_app.py"
+    },
+    {
+      "id": "document:readme-md",
+      "type": "document",
+      "name": "README.md",
+      "file": "README.md"
+    }
+  ],
+  "edges": [
+    {
+      "from": "class:TestConfig",
+      "to": "class:BaseModel",
+      "type": "inherits"
+    },
+    {
+      "from": "class:WebhookData",
+      "to": "class:BaseModel",
+      "type": "inherits"
+    }
+  ],
+  "subsystems": []
+}
